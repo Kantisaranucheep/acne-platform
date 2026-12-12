@@ -1,0 +1,63 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2328;
+  background: #f4f5f7;
+}
+
+body {
+  margin: 0;
+}
+
+.card {
+  max-width: 380px;
+  margin: 10vh auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.08);
+}
+
+h1 { margin: 0 0 4px; font-size: 1.4rem; }
+h2 { margin: 0 0 16px; font-size: 1rem; font-weight: 500; color: #57606a; }
+
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-size: 0.9rem; }
+
+input {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px;
+  font: inherit;
+  color: #fff;
+  background: #2f6feb;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+
+button.link {
+  padding: 0;
+  margin-top: 12px;
+  color: #2f6feb;
+  background: none;
+}
+
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.row .link { margin: 0; }
+
+.error { margin: 0; color: #cf222e; font-size: 0.9rem; }
+.muted { color: #57606a; }
+.center { text-align: center; margin-top: 20vh; }
+
+.badge {
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  background: #eef2ff;
+  border-radius: 999px;
+}
